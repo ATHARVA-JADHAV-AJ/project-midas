@@ -12,3 +12,6 @@ fix*.py
 outputs/
 uploads/
 .DS_Store
+
+
+.env
