@@ -1,4 +1,4 @@
-# Project Midas 🛡️
+# Project Midas 
 
 **Sovereign, Air-Gapped Agentic AI Operating System**  
 *SIH 2026 Grand Finale Architecture*
@@ -7,7 +7,7 @@ Project Midas is an enterprise-grade, fully autonomous Agentic AI workbench desi
 
 ---
 
-## 🚀 Core Architecture & Features
+### Core Architecture & Features
 
 ### 1. True Agentic Loop (ReAct)
 Midas isn't a static chatbot; it's an autonomous agent. Using a custom LangGraph state machine, the agent employs a **Plan → Act → Observe → Iterate** loop. It breaks ambiguous tasks into multi-step execution plans (e.g., Vision Extract → Code Execute → Document Generation) and autonomously self-corrects if its code fails during execution.
@@ -28,7 +28,7 @@ Document ingestion (PDF, DOCX) utilizes Docling for layout-aware chunking. To pr
 
 ---
 
-## 🛠️ Tech Stack
+## Tech Stack
 *   **Frontend:** Vanilla JS, CSS Keyframes, marked.js, Mermaid.js, KaTeX
 *   **Backend API:** Python, FastAPI, Redis Streams (Live WebSocket telemetry)
 *   **Agentic Graph:** LangGraph (Custom Nodes: Planner, Observer, Code Executor)
@@ -38,7 +38,7 @@ Document ingestion (PDF, DOCX) utilizes Docling for layout-aware chunking. To pr
 
 ---
 
-## ⚙️ Installation & Quick Start
+##  Installation & Quick Start
 
 ### 1. Prerequisites
 *   Docker & Docker Compose
@@ -70,7 +70,7 @@ docker compose up -d --build
 
 ---
 
-## 🧪 Evaluating the Agentic Capabilities
+##  Evaluating the Agentic Capabilities
 
 To test the true power of the agentic loop, try uploading a mock invoice or dataset (e.g., `data.xlsx`) with the following prompt:
 
